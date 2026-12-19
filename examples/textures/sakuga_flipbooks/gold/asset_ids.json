@@ -1,0 +1,23 @@
+{
+  "_note": "Route: LOCAL CONTENT FOLDER only (Mohammed, 2026-12-17: nothing gets uploaded to Roblox from now on). For a local Studio test, copy the PNGs of this folder into Studio's local content folder (%LOCALAPPDATA%\\Roblox\\Versions\\<version>\\content\\textures\\sakuga\\gold\\), outside the repo and only when a test actually runs, then load them as rbxasset:// paths below or as EditableImage Content. The content folder is wiped on Studio updates.",
+  "route": "local-content-folder",
+  "sheets": {
+    "backer": "rbxasset://textures/sakuga/gold/backer.png",
+    "body": "rbxasset://textures/sakuga/gold/body.png",
+    "inner": "rbxasset://textures/sakuga/gold/inner.png",
+    "burst": "rbxasset://textures/sakuga/gold/burst.png",
+    "crackle": "rbxasset://textures/sakuga/gold/crackle.png",
+    "ground": "rbxasset://textures/sakuga/gold/ground.png",
+    "tongue": "rbxasset://textures/sakuga/gold/tongue.png"
+  },
+  "archived_by_mohammed": {
+    "_note": "Archived by Mohammed (his action on the Creator Dashboard). Uploaded 2026-12-17 by RobloxVFX session 02 (v1.14.0 gold drawings, Grid4x4 256 px). Do not use; do not upload replacements.",
+    "backer": "rbxassetid://84646389484851",
+    "body": "rbxassetid://96952289346446",
+    "inner": "rbxassetid://137609845910114",
+    "burst": "rbxassetid://102025240281370",
+    "crackle": "rbxassetid://134033690328927",
+    "ground": "rbxassetid://129071933491329",
+    "tongue": "rbxassetid://101015054304883"
+  }
+}

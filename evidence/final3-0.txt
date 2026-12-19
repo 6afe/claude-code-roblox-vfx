@@ -1,0 +1,1 @@
+✓ roblox-vfx plugin valid: manifests OK, 22 skills, 8 commands, 1 agents, frontmatter complete.

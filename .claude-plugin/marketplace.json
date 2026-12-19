@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "description": "Claude Code plugin for Roblox visual effects by 6afe.",
+    "version": "1.16.0"
+  },
+  "name": "claude-code-roblox-vfx",
+  "owner": {
+    "name": "Mohammed Alshehri",
+    "url": "https://github.com/6afe"
+  },
+  "plugins": [
+    {
+      "author": {
+        "name": "Mohammed Alshehri",
+        "url": "https://github.com/6afe"
+      },
+      "category": "game-development",
+      "description": "Frame-by-frame effects with custom cel paths, signed-off holds, decoded atlas checks and a bounded Luau player.",
+      "homepage": "https://github.com/6afe/claude-code-roblox-vfx",
+      "keywords": [
+        "roblox",
+        "vfx",
+        "particles",
+        "luau",
+        "anime",
+        "abilities"
+      ],
+      "license": "MIT",
+      "name": "roblox-vfx",
+      "repository": "https://github.com/6afe/claude-code-roblox-vfx",
+      "source": "./",
+      "version": "1.16.0"
+    }
+  ]
+}

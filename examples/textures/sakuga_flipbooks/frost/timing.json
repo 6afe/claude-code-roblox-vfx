@@ -1,0 +1,197 @@
+{
+ "theme": "frost",
+ "palette": {
+  "rim": [
+   30,
+   104,
+   210
+  ],
+  "shell": [
+   96,
+   186,
+   255
+  ],
+  "inner": [
+   186,
+   236,
+   255
+  ],
+  "core": [
+   248,
+   254,
+   255
+  ],
+  "spark": [
+   210,
+   246,
+   255
+  ],
+  "shape": {
+   "spike": 1.22,
+   "lean": 0.1,
+   "sway": 0.6,
+   "jag": 0.7,
+   "licks": 1,
+   "count": 27,
+   "seed": 13
+  }
+ },
+ "cell": 256,
+ "grid": 4,
+ "sheets": {
+  "tongue": {
+   "layout": "Grid4x4",
+   "mode": "OneShot",
+   "lifetime": [
+    1.1,
+    1.4
+   ],
+   "blend": false,
+   "note": "16 cells over lifetime => ~12-14 cells/s; holds baked as repeated cells"
+  },
+  "body": {
+   "layout": "Grid4x4",
+   "mode": "Loop",
+   "framerate": 12,
+   "blend": false,
+   "note": "burst on 1s: 24 fps cell step; sustain on 2s: 12 dps; calm on 3s: 8 dps"
+  },
+  "inner": {
+   "layout": "Grid4x4",
+   "mode": "Loop",
+   "framerate": 12,
+   "blend": false,
+   "note": "start offset +5 drawings vs body"
+  },
+  "backer": {
+   "layout": "Grid4x4",
+   "mode": "Loop",
+   "framerate": 12,
+   "blend": false,
+   "note": "LightEmission 0, ZOffset behind body; enable when scene is bright (sky/snow)"
+  },
+  "crackle": {
+   "layout": "Grid4x4",
+   "mode": "Loop",
+   "framerate": 15,
+   "blend": false,
+   "note": "8 of 16 cells empty = on/off flicker"
+  },
+  "ground": {
+   "layout": "Grid4x4",
+   "mode": "OneShot",
+   "lifetime": [
+    0.7,
+    0.7
+   ],
+   "blend": false
+  },
+  "burst": {
+   "layout": "Grid4x4",
+   "mode": "Scripted",
+   "blend": false,
+   "note": "ImageLabel ImageRectOffset stepped by TRANSFORM_TIMING (exact ms holds)"
+  }
+ },
+ "tongue_chart": [
+  "bud",
+  "bud",
+  "smear",
+  "lick",
+  "lick",
+  "flick",
+  "flick",
+  "split",
+  "split",
+  "detach",
+  "detach",
+  "thin",
+  "thin",
+  "wisp",
+  "wisp",
+  "dead"
+ ],
+ "burst_chart": [
+  "gather",
+  "gather",
+  "gather2",
+  "gather2",
+  "squash",
+  "FLASH",
+  "IMPACT",
+  "SMEAR",
+  "erupt",
+  "erupt2",
+  "ring",
+  "ring2",
+  "fade",
+  "fade",
+  "wisps",
+  "empty"
+ ],
+ "crackle_on": [
+  1,
+  1,
+  0,
+  1,
+  0,
+  0,
+  1,
+  1,
+  1,
+  0,
+  1,
+  0,
+  0,
+  0,
+  1,
+  0
+ ],
+ "transformation_ms": [
+  [
+   "calm",
+   400,
+   "no aura; body sheet hidden; stand pose"
+  ],
+  [
+   "gather",
+   600,
+   "burst cells 0-3 on 3s; crouch; inner sheet at 0.42 scale, 8 dps; cracks ignite"
+  ],
+  [
+   "anticipation",
+   160,
+   "burst cell 4 hold x2; everything squashes 0.55"
+  ],
+  [
+   "flash",
+   42,
+   "burst cell 5 = 1 drawing white; hit-stop starts (75 ms)"
+  ],
+  [
+   "impact",
+   42,
+   "burst cell 6 = 1 drawing inverted silhouette; shake 0.55; FOV -6"
+  ],
+  [
+   "smear",
+   42,
+   "burst cell 7 = 1 drawing stretched pillar"
+  ],
+  [
+   "eruption",
+   500,
+   "burst cells 8-11 on 1s/2s; body sheet 24 dps, scale 1.08 overshoot; ground sheet once; tongues burst 24"
+  ],
+  [
+   "settle",
+   250,
+   "burst cells 12-15; body scale 1.08 -> 1.0 stepped (3 steps)"
+  ],
+  [
+   "sustain",
+   0,
+   "loop: body+inner 12 dps on 2s, tongues 14/s, crackle 15 fps, never frozen"
+  ]
+ ]
+}

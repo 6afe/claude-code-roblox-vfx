@@ -1,0 +1,57 @@
+Validating marketplace manifest: PROJECT\work\src\claude-code-roblox-vfx\.claude-plugin\marketplace.json
+
+Provides:
+
+  > skills: roblox-vfx:anime-ultimate-systems
+  > skills: roblox-vfx:anime-vfx-composition
+  > skills: roblox-vfx:aura-ascension-systems
+  > skills: roblox-vfx:character-move-set-kits
+  > skills: roblox-vfx:creative-direction-vfx
+  > skills: roblox-vfx:cross-engine-vfx-export
+  > skills: roblox-vfx:environmental-and-ui-vfx
+  > skills: roblox-vfx:first-principles-generation
+  > skills: roblox-vfx:floral-sakura-vfx
+  > skills: roblox-vfx:frame-by-frame-sakuga-vfx
+  > skills: roblox-vfx:medium-effort-quality-protocol
+  > skills: roblox-vfx:phoenix-flipbook-sakuga
+  > skills: roblox-vfx:procedural-vfx-generation
+  > skills: roblox-vfx:roblox-ability-vfx
+  > skills: roblox-vfx:roblox-screen-effects
+  > skills: roblox-vfx:roblox-vfx-core
+  > skills: roblox-vfx:roblox-vfx-math
+  > skills: roblox-vfx:roblox-vfx-performance
+  > skills: roblox-vfx:roblox-vfx-presets
+  > skills: roblox-vfx:roblox-vfx-textures
+  > skills: roblox-vfx:time-spells-vfx
+  > skills: roblox-vfx:vfx-readability-quality-gate
+  > commands: roblox-vfx:ability
+  > commands: roblox-vfx:character-kit
+  > commands: roblox-vfx:generate-theme
+  > commands: roblox-vfx:preset
+  > commands: roblox-vfx:showcase
+  > commands: roblox-vfx:ultimate
+  > commands: roblox-vfx:vfx
+  > commands: roblox-vfx:vfx-audit
+  > agents: roblox-vfx:vfx-artist
+
+Plugin directory checks for PROJECT\work\src\claude-code-roblox-vfx. The plugin directory is the catalog that plugins are submitted to; this is a subset of what it runs.
+
+ΓÇ╝ Found 1 plugin directory warning:
+
+  > .claude-plugin/plugin.json icon: No icon (ICON_MISSING). No icon found in the plugin. The validator looked for `icon` in plugin.json and for a file at .claude-plugin/icon.png or .svg, assets/icon.png or .svg, or a similar path.
+    Fix: Add a square PNG to the plugin folder at .claude-plugin/icon.png, or set `icon` in plugin.json to the path of a square PNG or JPEG in the plugin: 512 to 2048 px on each side, under 2 MB. SVG and WebP are not accepted. That file may become the listing icon only once: the first time the plugin is saved or submitted in the developer portal. Adding or changing it later does not change the icon.
+
+About these checks:
+
+  > This folder also holds a marketplace manifest. The plugin directory treats such a folder as a plugin, so these checks cover only the plugin in this folder. To check another plugin that the marketplace lists, run validate on that plugin's folder.
+
+These plugin directory checks do not change the result below.
+
+The directory also runs a safety scan and a policy review that this command does not.
+
+i Advice (does not change the verdict):
+
+  > PROJECT\work\src\claude-code-roblox-vfx\README.md: This README has no line that installs "roblox-vfx" from a marketplace. Add the install line, which works in one step on Claude Code 2.1.275 or later. In it, replace <owner>/<repo> with the repository that holds the marketplace.
+      /plugin install roblox-vfx --marketplace <owner>/<repo>
+
+ΓêÜ Validation passed

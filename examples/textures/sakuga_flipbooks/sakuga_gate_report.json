@@ -1,0 +1,472 @@
+{
+ "version": "1.15.0",
+ "scope": "2D simulation of the recipe; Roblox Studio look/FPS UNTESTED here",
+ "thresholds": {
+  "tongue_bud_vs_peak_max": 0.45,
+  "tongue_peak_index": [
+   3,
+   9
+  ],
+  "tongue_hold_delta_max": 0.0005,
+  "tongue_smear_aspect_min": 3.0,
+  "tongue_split_tips_min": 2,
+  "tongue_dead_alpha_max": 0.0005,
+  "body_peaks_min": 10,
+  "body_spikiness_min": 5.5,
+  "body_h_over_w_min": 1.25,
+  "body_bands_min": 4,
+  "body_drawing_delta_min": 0.015,
+  "body_up_tips_min": 3,
+  "crackle_off_cells": [
+   5,
+   10
+  ],
+  "burst_flash_cover_min": 0.6,
+  "burst_impact_dark_min": 0.1,
+  "sim_aura_contrast_min": 0.35,
+  "sim_char_vs_aura_min": 0.25,
+  "sim_peaks_min": 7,
+  "bright_aura_distinct_min": 0.55,
+  "sustain_frozen_windows_max": 0,
+  "flash_lum_min": 0.8,
+  "impact_dark_min": 0.12,
+  "impact_white_min": 0.4,
+  "line_sharp_points_min": 40,
+  "tongue_side_licks_min": 7,
+  "line_accent_strokes_min": 8,
+  "line_accent_share": [
+   0.01,
+   0.08
+  ],
+  "line_hilite_streaks_min": 3,
+  "theme_shape_iou_max": 0.85,
+  "theme_lean_abs_min": 0.2
+ },
+ "themes": {
+  "gold": {
+   "sheets": {
+    "tongue_area_curve": [
+     0.27799999713897705,
+     0.27799999713897705,
+     0.656000018119812,
+     0.8659999966621399,
+     0.9860000014305115,
+     0.9509999752044678,
+     0.859000027179718,
+     1.0,
+     0.9829999804496765,
+     0.8690000176429749,
+     0.6119999885559082,
+     0.3880000114440918,
+     0.22200000286102295,
+     0.10000000149011612,
+     0.0430000014603138,
+     0.0
+    ],
+    "tongue_bud_vs_peak": 0.27799999713897705,
+    "tongue_peak_index": 7,
+    "tongue_hold_delta": 0.0,
+    "tongue_smear_aspect": 4.98,
+    "tongue_split_tips": 2,
+    "tongue_dead_alpha": 0.0,
+    "body_peaks_min": 13,
+    "body_peaks_mean": 17.0,
+    "body_spikiness_min": 11.71,
+    "body_h_over_w_min": 1.28,
+    "body_up_tips_min": 5,
+    "body_bands_min": 9,
+    "body_drawing_delta_min": 0.0658,
+    "body_drawing_delta_mean": 0.0734,
+    "crackle_off_cells": 8,
+    "burst_flash_cover": 0.788,
+    "burst_impact_dark": 0.14,
+    "line_sharp_points_min": 47,
+    "line_sharp_points_mean": 56.7,
+    "line_accent_strokes_min": 18,
+    "line_accent_strokes_mean": 24.8,
+    "line_accent_share_max": 0.0318,
+    "line_accent_share_min": 0.0218,
+    "line_hilite_streaks_min": 4,
+    "line_hilite_streaks_mean": 7.9,
+    "tongue_side_licks_min": 8
+   },
+   "composite": {
+    "flash_lum": 0.847,
+    "impact_dark": 0.181,
+    "impact_white": 0.805,
+    "sustain_frozen_windows": 0,
+    "sustain_mean_delta": 0.0085,
+    "sim40_dark": {
+     "sim_px_per_stud": 12.85,
+     "sim_size": [
+      362,
+      204
+     ],
+     "aura_px": 7425,
+     "aura_contrast": 0.624,
+     "char_vs_aura": 0.622,
+     "peaks": 14,
+     "distinct": 0.968
+    },
+    "sim40_bright": {
+     "sim_px_per_stud": 12.85,
+     "sim_size": [
+      362,
+      204
+     ],
+     "aura_px": 9884,
+     "aura_contrast": 0.196,
+     "char_vs_aura": 0.641,
+     "peaks": 21,
+     "distinct": 0.988
+    }
+   },
+   "checks": {
+    "tongue_bud_small": 1.0,
+    "tongue_peak_mid_life": true,
+    "tongue_exact_hold": true,
+    "tongue_smear_stretched": 1.0,
+    "tongue_splits": true,
+    "tongue_dies": true,
+    "body_spike_peaks": true,
+    "body_spikiness": true,
+    "body_rising_tall": true,
+    "body_tips_point_up": true,
+    "body_cel_bands": true,
+    "body_redrawn": true,
+    "crackle_flicker": true,
+    "burst_flash": true,
+    "burst_impact": true,
+    "line_sharp_points": true,
+    "line_accent_strokes": true,
+    "line_accent_not_muddy": true,
+    "line_hilite_streaks": true,
+    "tongue_side_licks": true,
+    "flash_frame": true,
+    "impact_frame": true,
+    "sustain_alive": true,
+    "sim40_aura_contrast": true,
+    "sim40_char_readable": true,
+    "sim40_spiky": true,
+    "bright_bg_distinct": true
+   },
+   "pass": true
+  },
+  "void": {
+   "sheets": {
+    "tongue_area_curve": [
+     0.2840000092983246,
+     0.2840000092983246,
+     0.6169999837875366,
+     0.890999972820282,
+     0.9240000247955322,
+     0.9610000252723694,
+     0.8299999833106995,
+     1.0,
+     0.9789999723434448,
+     0.843999981880188,
+     0.656000018119812,
+     0.3889999985694885,
+     0.22699999809265137,
+     0.10199999809265137,
+     0.041999999433755875,
+     0.0
+    ],
+    "tongue_bud_vs_peak": 0.2840000092983246,
+    "tongue_peak_index": 7,
+    "tongue_hold_delta": 0.0,
+    "tongue_smear_aspect": 5.26,
+    "tongue_split_tips": 4,
+    "tongue_dead_alpha": 0.0,
+    "body_peaks_min": 12,
+    "body_peaks_mean": 14.9,
+    "body_spikiness_min": 10.88,
+    "body_h_over_w_min": 1.32,
+    "body_up_tips_min": 4,
+    "body_bands_min": 9,
+    "body_drawing_delta_min": 0.0701,
+    "body_drawing_delta_mean": 0.0811,
+    "crackle_off_cells": 8,
+    "burst_flash_cover": 0.788,
+    "burst_impact_dark": 0.14,
+    "line_sharp_points_min": 51,
+    "line_sharp_points_mean": 64.0,
+    "line_accent_strokes_min": 15,
+    "line_accent_strokes_mean": 22.5,
+    "line_accent_share_max": 0.0313,
+    "line_accent_share_min": 0.021,
+    "line_hilite_streaks_min": 3,
+    "line_hilite_streaks_mean": 7.4,
+    "tongue_side_licks_min": 9
+   },
+   "composite": {
+    "flash_lum": 0.83,
+    "impact_dark": 0.178,
+    "impact_white": 0.808,
+    "sustain_frozen_windows": 0,
+    "sustain_mean_delta": 0.0085,
+    "sim40_dark": {
+     "sim_px_per_stud": 12.85,
+     "sim_size": [
+      362,
+      204
+     ],
+     "aura_px": 7126,
+     "aura_contrast": 0.408,
+     "char_vs_aura": 0.505,
+     "peaks": 11,
+     "distinct": 0.961
+    },
+    "sim40_bright": {
+     "sim_px_per_stud": 12.85,
+     "sim_size": [
+      362,
+      204
+     ],
+     "aura_px": 8886,
+     "aura_contrast": 0.364,
+     "char_vs_aura": 0.495,
+     "peaks": 20,
+     "distinct": 0.734
+    }
+   },
+   "checks": {
+    "tongue_bud_small": 1.0,
+    "tongue_peak_mid_life": true,
+    "tongue_exact_hold": true,
+    "tongue_smear_stretched": 1.0,
+    "tongue_splits": true,
+    "tongue_dies": true,
+    "body_spike_peaks": true,
+    "body_spikiness": true,
+    "body_rising_tall": true,
+    "body_tips_point_up": true,
+    "body_cel_bands": true,
+    "body_redrawn": true,
+    "crackle_flicker": true,
+    "burst_flash": true,
+    "burst_impact": true,
+    "line_sharp_points": true,
+    "line_accent_strokes": true,
+    "line_accent_not_muddy": true,
+    "line_hilite_streaks": true,
+    "tongue_side_licks": true,
+    "flash_frame": true,
+    "impact_frame": true,
+    "sustain_alive": true,
+    "sim40_aura_contrast": true,
+    "sim40_char_readable": true,
+    "sim40_spiky": true,
+    "bright_bg_distinct": true
+   },
+   "pass": true
+  },
+  "frost": {
+   "sheets": {
+    "tongue_area_curve": [
+     0.2879999876022339,
+     0.2879999876022339,
+     0.6729999780654907,
+     0.906000018119812,
+     0.9399999976158142,
+     0.8870000243186951,
+     0.902999997138977,
+     0.9919999837875366,
+     1.0,
+     0.8539999723434448,
+     0.6389999985694885,
+     0.375,
+     0.22300000488758087,
+     0.10300000011920929,
+     0.0430000014603138,
+     0.0
+    ],
+    "tongue_bud_vs_peak": 0.2879999876022339,
+    "tongue_peak_index": 8,
+    "tongue_hold_delta": 0.0,
+    "tongue_smear_aspect": 4.67,
+    "tongue_split_tips": 2,
+    "tongue_dead_alpha": 0.0,
+    "body_peaks_min": 11,
+    "body_peaks_mean": 15.5,
+    "body_spikiness_min": 12.92,
+    "body_h_over_w_min": 1.31,
+    "body_up_tips_min": 3,
+    "body_bands_min": 9,
+    "body_drawing_delta_min": 0.0709,
+    "body_drawing_delta_mean": 0.0786,
+    "crackle_off_cells": 8,
+    "burst_flash_cover": 0.788,
+    "burst_impact_dark": 0.14,
+    "line_sharp_points_min": 41,
+    "line_sharp_points_mean": 58.0,
+    "line_accent_strokes_min": 20,
+    "line_accent_strokes_mean": 26.5,
+    "line_accent_share_max": 0.0317,
+    "line_accent_share_min": 0.0196,
+    "line_hilite_streaks_min": 3,
+    "line_hilite_streaks_mean": 9.1,
+    "tongue_side_licks_min": 9
+   },
+   "composite": {
+    "flash_lum": 0.853,
+    "impact_dark": 0.192,
+    "impact_white": 0.791,
+    "sustain_frozen_windows": 0,
+    "sustain_mean_delta": 0.0089,
+    "sim40_dark": {
+     "sim_px_per_stud": 12.85,
+     "sim_size": [
+      362,
+      204
+     ],
+     "aura_px": 7594,
+     "aura_contrast": 0.568,
+     "char_vs_aura": 0.616,
+     "peaks": 12,
+     "distinct": 0.969
+    },
+    "sim40_bright": {
+     "sim_px_per_stud": 12.85,
+     "sim_size": [
+      362,
+      204
+     ],
+     "aura_px": 6660,
+     "aura_contrast": 0.308,
+     "char_vs_aura": 0.645,
+     "peaks": 19,
+     "distinct": 0.816
+    }
+   },
+   "checks": {
+    "tongue_bud_small": 1.0,
+    "tongue_peak_mid_life": true,
+    "tongue_exact_hold": true,
+    "tongue_smear_stretched": 1.0,
+    "tongue_splits": true,
+    "tongue_dies": true,
+    "body_spike_peaks": true,
+    "body_spikiness": true,
+    "body_rising_tall": true,
+    "body_tips_point_up": true,
+    "body_cel_bands": true,
+    "body_redrawn": true,
+    "crackle_flicker": true,
+    "burst_flash": true,
+    "burst_impact": true,
+    "line_sharp_points": true,
+    "line_accent_strokes": true,
+    "line_accent_not_muddy": true,
+    "line_hilite_streaks": true,
+    "tongue_side_licks": true,
+    "flash_frame": true,
+    "impact_frame": true,
+    "sustain_alive": true,
+    "sim40_aura_contrast": true,
+    "sim40_char_readable": true,
+    "sim40_spiky": true,
+    "bright_bg_distinct": true
+   },
+   "pass": true
+  }
+ },
+ "theme_shapes": {
+  "iou_pairs": {
+   "gold-void": 0.781,
+   "gold-frost": 0.7917,
+   "void-frost": 0.7802
+  },
+  "iou_max": 0.7917,
+  "lean_measured": {
+   "gold": -0.0032,
+   "void": -0.0445,
+   "frost": 0.0045
+  },
+  "lean_row": {
+   "gold": 0.0,
+   "void": -0.3,
+   "frost": 0.1
+  },
+  "lean_ok": {
+   "gold": true,
+   "void": true,
+   "frost": true
+  },
+  "pass_": true
+ },
+ "before": {
+  "dir": "C:\\Users\\moozm\\Desktop\\MOHAMMED PROJECTS\\01-claude-plugins-PRIVATE\\claude-code-roblox-vfx\\Renders\\sakuga_v115_before\\sheets",
+  "themes": {
+   "gold": {
+    "line_sharp_points_min": 34,
+    "line_sharp_points_mean": 46.2,
+    "line_accent_strokes_min": 0,
+    "line_accent_strokes_mean": 0.0,
+    "line_accent_share_max": 0.0,
+    "line_accent_share_min": 0.0,
+    "line_hilite_streaks_min": 0,
+    "line_hilite_streaks_mean": 0.6,
+    "tongue_side_licks_min": 4,
+    "body_spikiness_min": 11.62,
+    "body_peaks_min": 12
+   },
+   "void": {
+    "line_sharp_points_min": 34,
+    "line_sharp_points_mean": 46.2,
+    "line_accent_strokes_min": 0,
+    "line_accent_strokes_mean": 0.1,
+    "line_accent_share_max": 0.0006,
+    "line_accent_share_min": 0.0,
+    "line_hilite_streaks_min": 0,
+    "line_hilite_streaks_mean": 0.4,
+    "tongue_side_licks_min": 4,
+    "body_spikiness_min": 11.62,
+    "body_peaks_min": 12
+   },
+   "frost": {
+    "line_sharp_points_min": 34,
+    "line_sharp_points_mean": 46.2,
+    "line_accent_strokes_min": 0,
+    "line_accent_strokes_mean": 0.0,
+    "line_accent_share_max": 0.0,
+    "line_accent_share_min": 0.0,
+    "line_hilite_streaks_min": 0,
+    "line_hilite_streaks_mean": 0.3,
+    "tongue_side_licks_min": 4,
+    "body_spikiness_min": 11.62,
+    "body_peaks_min": 12
+   }
+  },
+  "theme_shape_iou_max": 1.0,
+  "lean_measured": {
+   "gold": -0.0074,
+   "void": -0.0074,
+   "frost": -0.0074
+  }
+ },
+ "egg_control": {
+  "metrics": {
+   "body_peaks_min": 0,
+   "body_spikiness_min": 3.3,
+   "body_drawing_delta_min": 0.0,
+   "body_h_over_w_min": 1.33,
+   "body_up_tips_min": 0,
+   "line_sharp_points_min": 0,
+   "line_accent_strokes_min": 0,
+   "line_hilite_streaks_min": 0
+  },
+  "failed_checks": [
+   "line_sharp_points",
+   "line_accent_strokes",
+   "line_hilite_streaks",
+   "body_spike_peaks",
+   "body_spikiness",
+   "body_redrawn",
+   "body_tips_point_up"
+  ],
+  "must_fail": true,
+  "fails_as_required": true
+ },
+ "pass": true
+}

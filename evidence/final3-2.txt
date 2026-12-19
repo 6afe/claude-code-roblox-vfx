@@ -1,0 +1,86 @@
+{
+  "aura": {
+    "distinct": 10,
+    "median_change": 0.2837,
+    "40": {
+      "projected_width": 77,
+      "median_ink_pixels": 1224.0
+    },
+    "60": {
+      "projected_width": 51,
+      "median_ink_pixels": 661.0
+    }
+  },
+  "explosion": {
+    "distinct": 12,
+    "median_change": 0.7481,
+    "40": {
+      "projected_width": 129,
+      "median_ink_pixels": 1109.5
+    },
+    "60": {
+      "projected_width": 86,
+      "median_ink_pixels": 377.0
+    }
+  },
+  "slash": {
+    "distinct": 12,
+    "median_change": 0.3652,
+    "40": {
+      "projected_width": 90,
+      "median_ink_pixels": 338.5
+    },
+    "60": {
+      "projected_width": 60,
+      "median_ink_pixels": 235.0
+    }
+  },
+  "beam": {
+    "distinct": 14,
+    "median_change": 0.3771,
+    "40": {
+      "projected_width": 103,
+      "median_ink_pixels": 1670.0
+    },
+    "60": {
+      "projected_width": 69,
+      "median_ink_pixels": 543.0
+    }
+  },
+  "heal": {
+    "distinct": 8,
+    "median_change": 0.6062,
+    "40": {
+      "projected_width": 64,
+      "median_ink_pixels": 651.5
+    },
+    "60": {
+      "projected_width": 43,
+      "median_ink_pixels": 289.5
+    }
+  },
+  "sakura": {
+    "distinct": 9,
+    "median_change": 0.9303,
+    "40": {
+      "projected_width": 103,
+      "median_ink_pixels": 558.5
+    },
+    "60": {
+      "projected_width": 69,
+      "median_ink_pixels": 193.5
+    }
+  },
+  "time": {
+    "distinct": 11,
+    "median_change": 0.901,
+    "40": {
+      "projected_width": 103,
+      "median_ink_pixels": 1009.5
+    },
+    "60": {
+      "projected_width": 69,
+      "median_ink_pixels": 360.5
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "author": {
+    "name": "Mohammed Alshehri",
+    "url": "https://github.com/6afe"
+  },
+  "description": "Frame-by-frame effects with custom cel paths, signed-off holds, decoded atlas checks and a bounded Luau player.",
+  "homepage": "https://github.com/6afe/claude-code-roblox-vfx",
+  "keywords": [
+    "roblox",
+    "vfx",
+    "particles",
+    "luau",
+    "game-dev",
+    "anime",
+    "abilities",
+    "effects",
+    "presets",
+    "weather",
+    "first-principles",
+    "curl-noise",
+    "procedural"
+  ],
+  "license": "MIT",
+  "name": "roblox-vfx",
+  "repository": "https://github.com/6afe/claude-code-roblox-vfx",
+  "version": "1.16.0"
+}

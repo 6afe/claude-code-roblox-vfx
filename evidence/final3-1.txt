@@ -1,0 +1,11 @@
+✓ clean copy passes (exit 0, expected 0)
+✓ removing GATE 4 from generate-theme fails (exit 1, expected non-zero)
+✓ removing white-hot threshold fails (exit 1, expected non-zero)
+✓ removing mobile cap 450 fails (exit 1, expected non-zero)
+✓ shipping a gate FAIL fails (exit 1, expected non-zero)
+✓ deleting a cross-engine export fails (exit 1, expected non-zero)
+✓ shrinking frame bank fails (exit 1, expected non-zero)
+✓ removing spikiness threshold fails (exit 1, expected non-zero)
+✓ shipping a passing static egg fails (exit 1, expected non-zero)
+✓ restored copy passes again (exit 0, expected 0)
+✓ all gate negative tests pass
