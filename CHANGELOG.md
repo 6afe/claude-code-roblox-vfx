@@ -4,6 +4,10 @@ Frame-by-frame effects with custom cel paths, signed-off holds, decoded atlas ch
 
 # Changelog
 
+## Unreleased
+
+- **Docs:** stale "private testing" status corrected (public on GitHub, not Studio-proven); README Development section added with validate + negative gate tests.
+
 ## 1.14.0 — 2026-12-18
 
 PhoenixSuite (Astra) VFX integration. Built/locally checked,

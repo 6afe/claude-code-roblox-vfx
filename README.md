@@ -39,9 +39,9 @@ particle textures.
 
 Built by [Mohammed Alshehri](https://github.com/6afe). MIT licensed.
 
-> **Status: private testing.** This plugin is being tested and refined
-> before any public release. Install from a local clone (below) rather
-> than expecting a public marketplace listing yet.
+> **Status: public on GitHub** (6afe/claude-code-roblox-vfx), still being
+> refined; not yet runtime-proven in Roblox Studio by Phoenix. Install
+> from a local clone (below).
 
 ## Install
 
@@ -196,6 +196,15 @@ performance on real devices require testing in Studio and on phones.
 Texture placeholders must be replaced with your own uploaded assets.
 Effect quality comes from iteration: the skills include what to tune
 first when something looks weak, washed out, or laggy.
+
+## Development
+
+Validate after any change (structural/local checks, not Studio proof):
+
+```bash
+node scripts/validate.mjs
+node scripts/test_gates.mjs   # negative tests: broken gates must FAIL
+```
 
 ## License
 
