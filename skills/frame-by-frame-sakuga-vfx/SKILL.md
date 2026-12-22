@@ -96,3 +96,19 @@ Working implementation: `examples/LayeredAura.luau`
 (`playTransformation`, `deriveTheme`, `budgetLedger`, `audit`).
 Legacy smooth version kept as the failure reference:
 `examples/GoldenAscension.luau`. See also `aura-ascension-systems`.
+
+## Distance gate (40/60 studs, v1.17.0)
+
+Proof-resolution drawings lie: spikes that read at 420 px can
+vanish at the 8.6 px/stud a phone gets at 60 studs/720p. Before
+calling an aura readable, run `python3 examples/distance_gate.py
+--strict` — it area-averages the outline to the FOV-70 pixel
+budget at 40/60 studs x 1080p/720p and floors surviving spike
+peaks (>=8 @40/1080, >=6 @40/720+60/1080, >=5 @60/720),
+silhouette height (>=12% frame @40, >=8% @60) and core width
+(>=9 px @40/720). A smooth egg and a spike-shrunk aura are
+built-in negative controls and must fail. If your variant fails
+at 60/720, widen spike bases before adding more spikes — thin
+tips are the first thing coverage averaging eats. This is a 2D
+simulation of the recipe, not a Studio capture; still take the
+40/60-stud screenshots.

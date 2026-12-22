@@ -1,7 +1,7 @@
 {
   "metadata": {
     "description": "Claude Code plugin for Roblox visual effects by 6afe.",
-    "version": "1.16.0"
+    "version": "1.17.0"
   },
   "name": "claude-code-roblox-vfx",
   "owner": {
@@ -29,7 +29,7 @@
       "name": "roblox-vfx",
       "repository": "https://github.com/6afe/claude-code-roblox-vfx",
       "source": "./",
-      "version": "1.16.0"
+      "version": "1.17.0"
     }
   ]
 }

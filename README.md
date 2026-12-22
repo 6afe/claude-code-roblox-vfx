@@ -1,10 +1,10 @@
-# roblox-vfx 1.16.0
+# roblox-vfx 1.17.0
 
 Frame-by-frame effects with custom cel paths, signed-off holds, decoded atlas checks and a bounded Luau player.
 
-Read skills/phoenix-flipbook-sakuga/SKILL.md from this plugin first. Its 1.16.0 contract governs when older examples conflict. See CHANGES.md for the tested scope.
+Read skills/phoenix-flipbook-sakuga/SKILL.md from this plugin first. Its 1.17.0 contract governs when older examples conflict. See CHANGES.md for the tested scope.
 
-## Execution contract · 1.16.0
+## Execution contract · 1.17.0
 
 1. Name the tell, contact, release and quiet area. Author a 16-entry X-sheet first. Start at 18 fps for a looping aura, 24 for a burst, 30 for a slash. Use 8–16 distinct keys. Keep impact on ones, recovery on twos. Reserve the center 8% of the aura for the actor.
 2. Draw independent contours in examples/drawfx.py or supply --ink. Each cels key is the decimal key number. Values are [toneIndex, [[x,y],…]] polygons, ordered back to front in a 256-square. Set replace true for wholly new silhouettes. Keep coordinates 3–253. Vary curvature and timing between banks. Never transform a single frozen cel. For a new timing family add its profile to EX, cel_gate and Flipbook together.

@@ -710,6 +710,7 @@ for (const rel of [
        "drawing_delta_min", "negative_control_static_egg",
        "transformation_sheet", "--strict", "FRAME_BANK = 12"]],
     ["examples/aura_proof.py", ["aura_gate.py", "--strict"]],
+    ["examples/distance_gate.py", ["40", "60", "negative controls", "UNTESTED"]],
   ];
   for (const [rel, needles] of markers) {
     if (!existsSync(join(root, rel))) { problems.push(`missing ${rel}`); continue; }

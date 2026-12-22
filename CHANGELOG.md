@@ -1,10 +1,19 @@
-## 1.16.0 · 2026-12-18
+## 1.17.0 · 2026-12-18
 
 Frame-by-frame effects with custom cel paths, signed-off holds, decoded atlas checks and a bounded Luau player. Report estimated footprint separately from live distance captures. Check the last-to-first cut manually. See CHANGES.md for verification and limits.
 
 # Changelog
 
-## Unreleased
+## 1.17.0 — 2026-12-22
+
+- **New `examples/distance_gate.py`:** 40/60-stud visibility gate
+  for the sakuga spiky aura. Area-averages the recipe outline to
+  the real pixel budget (FOV 70; 19.3 px/stud at 40/1080p down to
+  8.6 at 60/720p) and measures surviving spike peaks, silhouette
+  % of frame, and core px. All 7 themes pass (peaks 9@40/1080,
+  5-7@60/720; silhouette ~16%@40, ~10.5%@60); smooth-egg and
+  spike-shrunk negative controls correctly fail. 2D coverage
+  simulation only — Studio stills/FPS remain **UNTESTED**.
 
 - **Docs:** stale "private testing" status corrected (public on GitHub, not Studio-proven); README Development section added with validate + negative gate tests.
 
